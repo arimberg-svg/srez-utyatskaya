@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Срез знаний. Утятская</title>
+  <meta name="description" content="81 вопрос для магазина на Утятской: компания, юрлица, касса, склад, брак, Битрикс24, продажи, ситуации и интернет-магазин." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#4208A8" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css?v=20261124a" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <img class="brand-logo" src="assets/logo.png" alt="У Михалыча" width="250" />
+      <span class="chip">Утятская · срез</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="screen-start" class="panel">
+      <p class="motto">Делаем мир крепче</p>
+      <h1>Срез знаний. Утятская</h1>
+      <p class="lead">Срез по смене магазина на Утятской: компания, организации, касса, склад, брак, Битрикс24, продажи, ситуации и интернет-магазин.</p>
+      <ul class="meta">
+        <li>81 вопрос: компания, юрлица, касса, склад, брак, Битрикс24, продажи, ситуации, интернет-магазин</li>
+        <li>60 минут. Один верный ответ</li>
+        <li>Норма: восемь верных из десяти в каждом блоке</li>
+      </ul>
+      <h2 class="rules-title">Правила прохождения теста</h2>
+      <ul class="meta">
+        <li>Во время теста правильные ответы не показываются.</li>
+        <li>Подробный разбор ошибок откроется на этой же странице сразу после ответа на последний вопрос.</li>
+        <li>Пройти тест повторно нельзя.</li>
+      </ul>
+      <p class="form-note">Балл и ошибки уйдут на arimberg@gmail.com.</p>
+
+      <form id="start-form" class="start-form" novalidate>
+        <label class="name-field">
+          <span>Кто проходит <em>*</em></span>
+          <select id="user-person" name="person" required>
+            <option value="" disabled selected>Выберите себя</option>
+          </select>
+        </label>
+        <p id="person-meta" class="person-meta" hidden></p>
+        <p id="attempt-note" class="form-note" hidden></p>
+        <p id="form-error" class="form-error" hidden>Выберите себя в списке.</p>
+        <button type="submit" class="btn primary" id="btn-start">Начать</button>
+        <button type="button" class="btn ghost" id="btn-open-review" hidden>Открыть свой результат</button>
+      </form>
+    </section>
+
+    <section id="screen-quiz" class="panel" hidden>
+      <div class="topbar">
+        <div class="progress-wrap" aria-hidden="true">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="topmeta">
+          <span id="q-counter">1 / 40</span>
+          <span id="q-timer" class="timer">40:00</span>
+          <span id="q-topic" class="topic"></span>
+        </div>
+      </div>
+      <h2 id="q-text"></h2>
+      <div id="options" class="options" role="radiogroup" aria-labelledby="q-text"></div>
+      <div class="nav">
+        <button type="button" class="btn ghost" id="btn-prev">Назад</button>
+        <button type="button" class="btn primary" id="btn-next" disabled>Далее</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="panel" hidden>
+      <p class="eyebrow">Результат</p>
+      <h1 id="score-title">Ваш результат</h1>
+      <p class="scoreline"><span id="score-num">0</span><span class="slash">/</span><span id="score-total">40</span></p>
+      <p id="score-percent" class="score-percent"></p>
+      <p id="score-verdict" class="lead"></p>
+      <p id="mail-status" class="mail-status" aria-live="polite"></p>
+      <h2 class="section-title">По блокам</h2>
+      <div id="topic-stats" class="topic-stats"></div>
+      <h2 class="section-title">Разбор</h2>
+      <p class="review-hint">Сначала ошибки, потом верные ответы.</p>
+      <div id="review" class="review"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Делаем мир крепче · срез знаний · ноябрь 2026</p>
+    </div>
+  </footer>
+
+  <script src="questions.js?v=20261124a"></script>
+  <script src="app.js?v=20261124a"></script>
+</body>
+</html>
